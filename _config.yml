@@ -38,10 +38,6 @@ google_analytics: UA-XXXXXXXXX # out your google-analytics code
 blog_name: Random Sampling
 blog_description: A few samples from my thought stream, wayy below Niquist!
 
-# Pagination
-paginate: 4
-permalink: /blog/:year/:title/
-paginate_path: /blog/page:num/
 
 text:
   pagination:
@@ -63,11 +59,7 @@ collections:
   news:
     defaults:
       layout: post
-    output: true
-    permalink: /news/:path/
-  projects:
-    output: true
-    permalink: /projects/:path/
+    output: false   # news items appear only in the News list on the homepage
 
 news_limit: 5
 
@@ -81,38 +73,12 @@ highlighter: pygments
 
 # Includes & excludes
 include: ['_pages']
-exclude: [vendor]
+exclude: [vendor, bin, deploy, Gemfile, Gemfile.lock, README.md]  # keep repo tooling off the live site
 
 # Plug-ins
 plugins:
     - jekyll-email-protect
-    - jekyll-paginate
-    - jekyll/scholar
     - jemoji
-
-# Jekyll-Scholar
-scholar:
-
-  last_name: Einstein
-
-  style: apa
-  locale: en
-
-  sort_by: year
-  order: descending
-
-  source: /_bibliography/
-  bibliography: papers.bib
-  bibliography_template: bib
-
-  replace_strings: true
-  join_strings: true
-
-  details_dir: bibliography
-  details_layout: bibtex.html
-  details_link: Details
-
-  query: "@*"
 
 # -----------------------------------------------------------------------------
 # Other settings

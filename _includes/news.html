@@ -8,7 +8,7 @@
         <td class="date">{{ item.date | date: "%b %Y" }}</td>
         <td class="announcement">
           {% if item.inline %}
-            {{ item.content | remove: '<p>' | remove: '</p>' | emojify }}
+            {{ item.content | markdownify | remove: '<p>' | remove: '</p>' | strip | emojify }}
           {% else %}
             <a class="news-title" href="{{ item.url | prepend: site.baseurl }}">{{ item.title }}</a>
           {% endif %}
