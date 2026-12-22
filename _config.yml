@@ -4,8 +4,10 @@
 name: Shwetha Ram
 title: Shwetha Ram
 email: shwethar@adobe.com
-description: > # this means to ignore newlines until "url:"
-  Personal Website
+description: > # used for search results and link previews
+  Shwetha Ram is a Senior Applied Scientist at Adobe working on multimodal foundation models, agentic reasoning and generative AI.
+job_title: Senior Applied Scientist
+employer: Adobe
 footer_text: >
    
   

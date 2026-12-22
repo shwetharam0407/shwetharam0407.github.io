@@ -2,7 +2,7 @@
   {% for p in site.data.publications %}
   <div class="paper">
     {% if p.teaser_video %}
-      <video class="paper-thumb" autoplay muted loop playsinline preload="metadata" aria-label="{{ p.title | split: ':' | first }} teaser animation"{% if p.teaser %} poster="{{ p.teaser | prepend: '/assets/img/teasers/' | prepend: site.baseurl | prepend: site.url }}"{% endif %}>
+      <video class="paper-thumb" muted loop playsinline preload="none" aria-label="{{ p.title | split: ':' | first }} teaser animation"{% if p.teaser %} poster="{{ p.teaser | prepend: '/assets/img/teasers/' | prepend: site.baseurl | prepend: site.url }}"{% endif %}>
         <source src="{{ p.teaser_video | prepend: '/assets/img/teasers/' | prepend: site.baseurl | prepend: site.url }}" type="video/mp4">
       </video>
     {% elsif p.teaser %}

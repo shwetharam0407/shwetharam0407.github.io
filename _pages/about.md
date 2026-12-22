@@ -38,7 +38,7 @@ I’m a Carnatic vocalist, a disciple of [Dr. T S Sathyavathi](https://www.tssat
   </figure>
   <figure class="tile">
     <div class="tile-media">
-      <video autoplay muted loop playsinline preload="auto" poster="{{ '/assets/img/teasers/amazon-lifestyle-poster.jpg' | prepend: site.baseurl }}" aria-label="Catalog images of a coffee table, then generated lifestyle images of the same table in living rooms">
+      <video muted loop playsinline preload="none" poster="{{ '/assets/img/teasers/amazon-lifestyle-poster.jpg' | prepend: site.baseurl }}" aria-label="Catalog images of a coffee table, then generated lifestyle images of the same table in living rooms">
         <source src="{{ '/assets/img/teasers/amazon-lifestyle.mp4' | prepend: site.baseurl }}" type="video/mp4">
       </video>
     </div>
@@ -52,7 +52,7 @@ I’m a Carnatic vocalist, a disciple of [Dr. T S Sathyavathi](https://www.tssat
   </figure>
   <figure class="tile">
     <div class="tile-media">
-      <video autoplay muted loop playsinline preload="auto" poster="{{ '/assets/img/teasers/amazon-video-previews-poster.jpg' | prepend: site.baseurl }}" aria-label="Video previews playing in Amazon search results">
+      <video muted loop playsinline preload="none" poster="{{ '/assets/img/teasers/amazon-video-previews-poster.jpg' | prepend: site.baseurl }}" aria-label="Video previews playing in Amazon search results">
         <source src="{{ '/assets/img/teasers/amazon-video-previews.mp4' | prepend: site.baseurl }}" type="video/mp4">
       </video>
     </div>
@@ -60,7 +60,7 @@ I’m a Carnatic vocalist, a disciple of [Dr. T S Sathyavathi](https://www.tssat
   </figure>
   <figure class="tile">
     <div class="tile-media">
-      <video autoplay muted loop playsinline preload="auto" poster="{{ '/assets/img/teasers/amazon-face-augmentations-poster.jpg' | prepend: site.baseurl }}" aria-label="Original and synthetically augmented faces side by side: forehead occlusion, glasses, beard and makeup">
+      <video muted loop playsinline preload="none" poster="{{ '/assets/img/teasers/amazon-face-augmentations-poster.jpg' | prepend: site.baseurl }}" aria-label="Original and synthetically augmented faces side by side: forehead occlusion, glasses, beard and makeup">
         <source src="{{ '/assets/img/teasers/amazon-face-augmentations.mp4' | prepend: site.baseurl }}" type="video/mp4">
       </video>
     </div>
@@ -68,7 +68,7 @@ I’m a Carnatic vocalist, a disciple of [Dr. T S Sathyavathi](https://www.tssat
   </figure>
   <figure class="tile">
     <div class="tile-media tile-media-dark">
-      <video autoplay muted loop playsinline preload="auto" poster="{{ '/assets/img/teasers/novel-view-synthesis-poster.jpg' | prepend: site.baseurl }}" aria-label="Real-time novel view synthesis of a classroom scene as the viewpoint moves">
+      <video muted loop playsinline preload="none" poster="{{ '/assets/img/teasers/novel-view-synthesis-poster.jpg' | prepend: site.baseurl }}" aria-label="Real-time novel view synthesis of a classroom scene as the viewpoint moves">
         <source src="{{ '/assets/img/teasers/novel-view-synthesis.mp4' | prepend: site.baseurl }}" type="video/mp4">
       </video>
     </div>
@@ -119,7 +119,7 @@ I’m a Carnatic vocalist, a disciple of [Dr. T S Sathyavathi](https://www.tssat
 <div class="papers">
   <div class="paper">
     <a class="fun-media fun-media-reel" href="https://www.instagram.com/p/DPSneJvEb-n/" target="_blank" rel="noopener" title="Watch the full reel on Instagram">
-      <video autoplay muted loop playsinline preload="auto" poster="{{ '/assets/img/teasers/mahishasura-poster.jpg' | prepend: site.baseurl }}" aria-label="Mahishasura Mardini reel preview">
+      <video muted loop playsinline preload="none" poster="{{ '/assets/img/teasers/mahishasura-poster.jpg' | prepend: site.baseurl }}" aria-label="Mahishasura Mardini reel preview">
         <source src="{{ '/assets/img/teasers/mahishasura-clip.mp4' | prepend: site.baseurl }}" type="video/mp4">
       </video>
     </a>
@@ -133,7 +133,7 @@ I’m a Carnatic vocalist, a disciple of [Dr. T S Sathyavathi](https://www.tssat
 
   <div class="paper">
     <div class="fun-media fun-media-reel fun-media-light">
-      <video autoplay muted loop playsinline preload="auto" poster="{{ '/assets/img/teasers/eye2eye.jpg' | prepend: site.baseurl }}" aria-label="Eye2Eye poster panels: problem, solution and approach">
+      <video muted loop playsinline preload="none" poster="{{ '/assets/img/teasers/eye2eye.jpg' | prepend: site.baseurl }}" aria-label="Eye2Eye poster panels: problem, solution and approach">
         <source src="{{ '/assets/img/teasers/eye2eye.mp4' | prepend: site.baseurl }}" type="video/mp4">
       </video>
     </div>
@@ -192,7 +192,7 @@ I’m a Carnatic vocalist, a disciple of [Dr. T S Sathyavathi](https://www.tssat
         if (e.isIntersecting) { var p = e.target.play(); if (p && p.catch) p.catch(function () {}); }
         else { e.target.pause(); }
       });
-    }, { threshold: 0.25 });
+    }, { threshold: 0.25, rootMargin: '200px 0px' });
     vids.forEach(function (v) { io.observe(v); });
   })();
 </script>

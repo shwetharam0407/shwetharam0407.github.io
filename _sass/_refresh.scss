@@ -273,3 +273,19 @@ footer {
   position: static !important;
   a { color: var(--muted); }
 }
+
+// ---- Copy email button ----------------------------------------------------
+
+.copy-email {
+  margin-left: 8px;
+  padding: 3px 10px;
+  font: inherit;
+  font-size: 0.82rem;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border: 1px solid transparent;
+  border-radius: 999px;
+  cursor: pointer;
+  vertical-align: 1px;
+  &:hover { border-color: var(--accent); }
+}

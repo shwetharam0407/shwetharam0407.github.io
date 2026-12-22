@@ -20,7 +20,24 @@ layout: default
 </article>
 
 {% if page.social %}
-<p class="contact-note">{{ site.contact_note }}</p>
+{% assign email_parts = site.email | split: '@' %}
+<p class="contact-note">
+  {{ site.contact_note | strip }}
+  <button type="button" class="copy-email" data-u="{{ email_parts[0] }}" data-d="{{ email_parts[1] }}" aria-live="polite">
+    <i class="far fa-copy" aria-hidden="true"></i> <span>Copy email</span>
+  </button>
+</p>
+<script>
+  // Assemble the address only on click, so it never appears as plain text for scrapers.
+  document.querySelectorAll('.copy-email').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var addr = btn.dataset.u + '@' + btn.dataset.d, label = btn.querySelector('span');
+      function done(ok) { label.textContent = ok ? 'Copied!' : addr; setTimeout(function () { label.textContent = 'Copy email'; }, 2000); }
+      if (navigator.clipboard) navigator.clipboard.writeText(addr).then(function () { done(true); }, function () { done(false); });
+      else done(false);
+    });
+  });
+</script>
 {% endif %}
 
 <script>
