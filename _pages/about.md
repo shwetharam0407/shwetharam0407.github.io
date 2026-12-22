@@ -8,6 +8,8 @@ profile:
   align: left
   image: profile_pic.jpg
   image_full: profile_pic_fullres.jpg
+  role: Senior Applied Scientist · Adobe
+  tagline: Multimodal foundation models · Agentic reasoning · Generative AI
   address: >
 
 news: false  # News is placed manually below the bio
@@ -77,7 +79,7 @@ I’m a Carnatic vocalist, a disciple of [Dr. T S Sathyavathi](https://www.tssat
 <style>
   .tiles { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px 20px; margin: 1rem 0 2.5rem; }
   .tile { margin: 0; width: calc((100% - 40px) / 3); }
-  .tile-media { aspect-ratio: 1 / 1; border: 1px solid #ccc; border-radius: 8px; overflow: hidden; background: #fff; }
+  .tile-media { aspect-ratio: 1 / 1; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: #fff; }
   .tile-media img, .tile-media video { width: 100%; height: 100%; object-fit: contain; display: block; }
   .tile-media-dark { background: #000; }
   .tile figcaption { margin-top: 8px; font-size: 0.9em; font-weight: 600; line-height: 1.35; }
@@ -162,7 +164,7 @@ I’m a Carnatic vocalist, a disciple of [Dr. T S Sathyavathi](https://www.tssat
 </div>
 
 <style>
-  .fun-media { width: 300px; border-radius: 8px; overflow: hidden; border: 1px solid #ccc; background: #000; }
+  .fun-media { width: 300px; border-radius: 8px; overflow: hidden; border: 1px solid var(--border); background: #000; }
   .video-embed { position: relative; aspect-ratio: 16 / 9; }
   .video-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; }
   .fun-desc { margin-top: 10px; }
@@ -171,7 +173,7 @@ I’m a Carnatic vocalist, a disciple of [Dr. T S Sathyavathi](https://www.tssat
   .fun-media-img img { width: 100%; height: 100%; object-fit: contain; display: block; }
   .fun-media-tall { height: 300px; }
   .fun-media-light video { object-fit: contain; }
-  .fun-award { color: #B509AC; }
+  .fun-award { color: var(--accent); }
   .title-small { font-size: 0.72em; font-weight: normal; }
   .fun-media-reel { display: block; height: 400px; }
   .fun-media-reel video { width: 100%; height: 100%; object-fit: cover; display: block; }

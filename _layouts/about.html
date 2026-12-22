@@ -1,20 +1,39 @@
 ---
-layout: page
+layout: default
 ---
-
-{% if page.profile %}
-  <div class="profile col one {{ page.profile.align }}">
-    {% if page.profile.image %}
-      {% if page.profile.image_full %}<a href="{{ page.profile.image_full | prepend: '/assets/img/' | prepend: site.baseurl | prepend: site.url }}" target="_blank" rel="noopener" title="Open full-resolution photo">{% endif %}
-      <img class="one" src="{{ page.profile.image | prepend: '/assets/img/' | prepend: site.baseurl | prepend: site.url }}" alt="Profile photo" style="border-radius: 50%; max-width:155px;">
-      {% if page.profile.image_full %}</a>{% endif %}
-    {% endif %}
-    {% if page.profile.address %}
-      <div class="address">
-        {{ page.profile.address }}
-      </div>
-    {% endif %}
+<section class="hero" id="about">
+  {% if page.profile.image %}
+  <a class="hero-photo" {% if page.profile.image_full %}href="{{ page.profile.image_full | prepend: '/assets/img/' | prepend: site.baseurl | prepend: site.url }}" target="_blank" rel="noopener" title="Open full-resolution photo"{% endif %}>
+    <img src="{{ page.profile.image | prepend: '/assets/img/' | prepend: site.baseurl | prepend: site.url }}" alt="Photo of {{ site.name }}">
+  </a>
+  {% endif %}
+  <div class="hero-text">
+    <h1 class="hero-name">{{ site.name }}</h1>
+    {% if page.profile.role %}<p class="hero-role">{{ page.profile.role }}</p>{% endif %}
+    {% if page.profile.tagline %}<p class="hero-tagline">{{ page.profile.tagline }}</p>{% endif %}
+    <div class="hero-links">{% include social_icons.html %}</div>
   </div>
+</section>
+
+<article class="post-content">
+  {{ content }}
+</article>
+
+{% if page.social %}
+<p class="contact-note">{{ site.contact_note }}</p>
 {% endif %}
 
-{{ content }}
+<script>
+  // Highlight the menu item for the section currently in view.
+  (function () {
+    var links = document.querySelectorAll('.topnav-links a[data-section]');
+    var ids = ['about', 'research', 'fun-projects'];
+    function update() {
+      var current = 'about', y = window.scrollY + 120;
+      ids.forEach(function (id) { var el = document.getElementById(id); if (el && el.offsetTop <= y) current = id; });
+      if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 4) current = ids[ids.length - 1];
+      links.forEach(function (a) { a.classList.toggle('active', a.dataset.section === current); });
+    }
+    window.addEventListener('scroll', update, { passive: true }); update();
+  })();
+</script>
