@@ -1,0 +1,85 @@
+# Papers shown in the "Research > Publications" section of the home page, in this order.
+#
+# Fields:
+#   title (venue/year are kept for reference but not displayed)
+#   authors: either a plain string, or a list of {name, url} (url optional).
+#            "Shwetha Ram" / "S. Ram" is bolded automatically.
+#   teaser: image filename in assets/img/teasers/ (leave blank for a placeholder)
+#   teaser_video: optional .mp4 in assets/img/teasers/ — plays muted on loop; `teaser` is used as its poster frame
+#   links:  any of paper / pdf / website / code / talk / video / slides / poster — only filled ones are shown, in the order listed
+
+- title: "DreamBlend: Advancing Personalized Fine-tuning of Text-to-Image Diffusion Models"
+  authors:
+    - name: Shwetha Ram
+    - name: Tal Neiman
+      url: https://scholar.google.com/citations?user=M4tbLXsAAAAJ&hl=en
+    - name: Qianli Feng
+      url: https://scholar.google.com/citations?user=F4zWofIAAAAJ&hl=en
+    - name: Andrew Stuart
+      url: http://stuart.caltech.edu/
+    - name: Son Tran
+      url: https://scholar.google.com/citations?user=P0EbpmgAAAAJ&hl=en
+    - name: Trishul Chilimbi
+      url: https://scholar.google.com/citations?user=DrNeo_0AAAAJ&hl=en
+  venue: WACV
+  year: 2025
+  teaser_video: dreamblend.mp4
+  teaser: dreamblend-poster.jpg
+  links:
+    paper: https://openaccess.thecvf.com/content/WACV2025/html/Ram_DreamBlend_Advancing_Personalized_Fine-Tuning_of_Text-to-Image_Diffusion_Models_WACV_2025_paper.html
+    pdf: https://arxiv.org/pdf/2411.19390
+    website: https://shwetharam0407.github.io/dreamblend/
+    talk: https://www.youtube.com/watch?v=uiS9ijiUsK8
+
+- title: "SpatialDarwin: Harness Evolution for Spatial Reasoning"
+  authors:
+    - name: Shwetha Ram
+    - name: Fabian Caba Heilbron
+      url: https://fabiancaba.com/
+    - name: Pankaj Nathani
+      url: https://github.com/pankajnathani
+  venue: arXiv
+  year: 2026
+  teaser_video: spatialdarwin.mp4
+  teaser: spatialdarwin-poster.webp
+  links:
+    paper: https://arxiv.org/abs/2612.04338
+    website: https://spatialdarwin.github.io/
+
+- title: "VideoGeneralist: Coding Agents Are Strong Video Reasoners"
+  authors:
+    - name: Joseph Fioresi
+      url: https://joefioresi718.github.io/
+    - name: Fabian Caba Heilbron
+      url: https://fabiancaba.com/
+    - name: Shwetha Ram
+    - name: Mubarak Shah
+      url: https://scholar.google.com/citations?user=p8gsO3gAAAAJ&hl=en
+    - name: Pankaj Nathani
+      url: https://github.com/pankajnathani
+  venue: arXiv
+  year: 2026
+  teaser: videogeneralist.png
+  links:
+    paper: https://arxiv.org/abs/2612.23244
+    website: https://joefioresi718.github.io/VideoGeneralist_webpage/
+    video: https://joefioresi718.github.io/VideoGeneralist_webpage/static/videos/demo.mp4
+
+- title: "SMPRO: Self-Supervised Visual Preference Alignment via Differentiable Multi-Preference Multi-Group Ranking"
+  authors:
+    - name: Sirnam Swetha
+      url: https://swetha5.github.io/
+    - name: Rui Meng
+    - name: Shwetha Ram
+    - name: Tal Neiman
+      url: https://www.amazon.science/author/tal-neiman
+    - name: Son Tran
+      url: https://www.amazon.science/author/son-tran
+    - name: Mubarak Shah
+      url: https://www.crcv.ucf.edu/person/mubarak-shah/
+  venue: AAAI
+  year: 2026
+  teaser: smpro.jpg
+  links:
+    paper: https://ojs.aaai.org/index.php/AAAI/article/view/41132
+    pdf: https://cdn.amazon.science/42/6b/317eb77440e6a13f0d86d776a7b5/scipub-approval152129-39624262-smpro-selfsupervised-visual-preference-alignment-via-differentiable-multipreference-multigroup-ranking.pdf

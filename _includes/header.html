@@ -28,15 +28,9 @@
         <!-- Blog
         <a class="page-link" href="{{ '/blog/' | prepend: site.baseurl | prepend: site.url }}">blog</a>
         -->
-        <!-- Pages -->
-        {% for page in site.pages %}
-          {% if page.title and page.url != "/" %}
-            <a class="page-link" href="{{ page.url | prepend: site.baseurl | prepend: site.url }}">{{ page.title }}</a>
-          {% endif %}
-        {% endfor %}
-
-        <!-- CV link -->
-        <!-- <a class="page-link" href="{{ '/assets/pdf/CV.pdf' | prepend: site.baseurl | prepend: site.url }}">vitae</a> -->
+        <!-- In-page sections (one-page site) -->
+        <a class="page-link" href="{{ site.baseurl | prepend: site.url }}/#research">research</a>
+        <a class="page-link" href="{{ site.baseurl | prepend: site.url }}/#fun-projects">other fun projects</a>
 
       </div>
     </nav>

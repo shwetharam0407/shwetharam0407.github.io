@@ -5,7 +5,9 @@ layout: page
 {% if page.profile %}
   <div class="profile col one {{ page.profile.align }}">
     {% if page.profile.image %}
-      <img class="one" src="{{ page.profile.image | prepend: '/assets/img/' | prepend: site.baseurl | prepend: site.url }}" style="border-radius: 50%; max-width:155px;">
+      {% if page.profile.image_full %}<a href="{{ page.profile.image_full | prepend: '/assets/img/' | prepend: site.baseurl | prepend: site.url }}" target="_blank" rel="noopener" title="Open full-resolution photo">{% endif %}
+      <img class="one" src="{{ page.profile.image | prepend: '/assets/img/' | prepend: site.baseurl | prepend: site.url }}" alt="Profile photo" style="border-radius: 50%; max-width:155px;">
+      {% if page.profile.image_full %}</a>{% endif %}
     {% endif %}
     {% if page.profile.address %}
       <div class="address">

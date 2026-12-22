@@ -18,6 +18,17 @@
 
     {% include hemline.html %}
 
+    <script>
+      // Open links that leave this site in a new tab.
+      document.querySelectorAll('a[href]').forEach(function (a) {
+        if (/^https?:/i.test(a.getAttribute('href')) && a.hostname !== location.hostname) {
+          a.target = '_blank';
+          var rel = (a.getAttribute('rel') || '').split(/\s+/);
+          if (rel.indexOf('noopener') < 0) rel.push('noopener');
+          a.setAttribute('rel', rel.join(' ').trim());
+        }
+      });
+    </script>
   </body>
 
 </html>
